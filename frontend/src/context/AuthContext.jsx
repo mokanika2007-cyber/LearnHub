@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useState } from 'react';
 const AuthContext = createContext(null);
 
 // Live Render backend URL
-const API_URL = import.meta.env.VITE_API_URL || 'https://learnhub-1-qyek.onrender.com';
+const API_URL = import.meta.env.VITE_API_URL || '';
 
 const apiUrl = (url) => `${API_URL}${url}`;
 
