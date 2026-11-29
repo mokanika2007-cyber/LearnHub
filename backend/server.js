@@ -43,7 +43,7 @@ app.use('/api/quizzes', quizRoutes);
 app.use('/api/admin', adminRoutes);
 
 // Serve the built React frontend from the same Render web service.
-const frontendDist = path.join(__dirname, '..', 'frontend', 'dist');
+const frontendDist = path.join(__dirname, 'public');
 app.use(express.static(frontendDist));
 
 app.get('*', (req, res, next) => {
