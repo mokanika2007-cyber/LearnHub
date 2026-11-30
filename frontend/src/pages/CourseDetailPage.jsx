@@ -23,7 +23,9 @@ export default function CourseDetailPage() {
     setLoading(true);
     setError('');
     try {
-      const res = await fetch(`/api/courses/${id}`);
+      const res = await fetch(
+  `https://learnhub-1-qyek.onrender.com/api/courses/${id}`
+);
       const data = await res.json();
       if (!res.ok) throw new Error(data.message || 'Failed to load course');
       setCourse(data.course);
