@@ -16,7 +16,7 @@ export default function CoursesPage() {
       if (search.trim()) params.append('search', search.trim());
       if (category !== 'All') params.append('category', category);
 
-      const res = await fetch(`/api/courses?${params.toString()}`);
+      const res = await fetch(`https://learnhub-1-qyek.onrender.com/api/courses?${params.toString()}`);
       const data = await res.json();
       if (!res.ok) throw new Error(data.message || 'Failed to load courses');
       setCourses(data.courses);
